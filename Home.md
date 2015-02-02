@@ -17,7 +17,10 @@ Welcome to the pytraj wiki!
 ## 2. Using pip
 Not yet supported
 
-## 3. run small test after installing
+## 3. Using conda
+Not yet
+
+## 4. run small test after installing
 python -c 'import pytraj as pt; pt.run_tests()'
 
 if you install via github, you will get full test runs
