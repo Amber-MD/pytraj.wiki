@@ -3,9 +3,9 @@ Welcome to the pytraj wiki!
 # Install
 ## 1. Fresh install with pre-shipped cpptraj version (v15.22b)- following those steps (estimated ~20 minutes)
 
-* `wget https://github.com/pytraj/pytraj/archive/v0.1beta.tar.gz`
-* `tar -xf v0.1beta.tar.gz`
-* `cd pytraj-0.1beta/`
+* `wget https://github.com/pytraj/pytraj/archive/pytraj.v0.1.beta.tar.gz`
+* `tar -xf pytraj.v0.1.beta.tar.gz`
+* `cd pytraj-pytraj.v0.1.beta/`
 * `sh ./installs/install_cpptraj.sh`
 * (follow output instruction from above step)
 * `python setup.py install`
