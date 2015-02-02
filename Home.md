@@ -10,7 +10,7 @@ Welcome to the pytraj wiki!
 * (follow output instruction from above step)
 * `python setup.py install`
 * Done
-* Simple test: python -c `import pytraj as pt; pt.run_tests()`
+* Simple test: python -c 'import pytraj as pt; pt.run_tests()'
 
 > Note: Possible failure: can not find netcdf.h file. Make sure to install netcdeflib or specify its include path
 
