@@ -1,7 +1,7 @@
 Welcome to the pytraj wiki!
 
 # Install
-## 1. Fresh install with pre-shipped cpptraj version (v15.22b)- following those steps (estimated ~20 minutes)
+## 1. Fresh install with pre-shipped cpptraj development version- following those steps (estimated ~20 minutes)
 * check the newest version in this link: [https://github.com/pytraj/pytraj/releases/](https://github.com/pytraj/pytraj/releases/)
 * `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
 * `tar -xf 0.1.beta.8.tar.gz`
