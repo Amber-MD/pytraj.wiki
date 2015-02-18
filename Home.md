@@ -17,6 +17,8 @@ Welcome to the pytraj wiki!
     * cd cpptraj
     * export CPPTRAJHOME=`pwd`
     * ./configure -shared -nomathlib gnu
+    * (if you're using Amber, you can do `./configure -shared -nomathlib -amberlib gnu`
+    * make libcpptraj
 * the install pytraj
     * pip install pytraj
 
