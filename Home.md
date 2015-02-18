@@ -2,9 +2,13 @@ Welcome to the pytraj wiki!
 
 # Install
 ## 1. github version (pytraj will take care of installing `libcpptraj`)
-* `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
-* `tar -xf 0.1.beta.8.tar.gz`
-* `cd pytraj-0.1.beta.8`
+* if using the most updated pytraj version (recommended)
+    * git clone https://github.com/pytraj/pytraj
+    * cd pytraj
+* if using specific verion (go to `archive` folder to check the most updated and stable version)
+    * `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
+    * `tar -xf 0.1.beta.8.tar.gz`
+    * `cd pytraj-0.1.beta.8`
 * `python setup.py install`
 * Done
 * Simple test: python -c 'import pytraj as pt; pt.run_tests()'
@@ -17,9 +21,9 @@ Welcome to the pytraj wiki!
     * cd cpptraj
     * export CPPTRAJHOME=`pwd`
     * ./configure -shared -nomathlib gnu
-    * (if you're using Amber, you can do `./configure -shared -nomathlib -amberlib gnu`
+    * (if you're using Amber, you can do `./configure -shared -nomathlib -amberlib gnu`)
     * make libcpptraj
-* the install pytraj
+* then install pytraj
     * pip install pytraj
 
 ## 3. Using conda
