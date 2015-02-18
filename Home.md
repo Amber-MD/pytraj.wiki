@@ -1,8 +1,7 @@
 Welcome to the pytraj wiki!
 
 # Install
-## 1. Fresh install with pre-shipped cpptraj development version- following those steps (estimated ~20 minutes)
-* check the newest version in this link: [https://github.com/pytraj/pytraj/releases/](https://github.com/pytraj/pytraj/releases/)
+## 1. github version
 * `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
 * `tar -xf 0.1.beta.8.tar.gz`
 * `cd pytraj-0.1.beta.8`
@@ -13,7 +12,13 @@ Welcome to the pytraj wiki!
 > Note: Possible failure: can not find netcdf.h file. Make sure to install netcdeflib or specify its include path
 
 ## 2. Using pip
-Not yet supported
+* install libcpptraj
+    * git clone https://github.com/mojyt/cpptraj
+    * cd cpptraj
+    * export CPPTRAJHOME=`pwd`
+    * ./configure -shared -nomathlib gnu
+* the install pytraj
+    * pip install pytraj
 
 ## 3. Using conda
 Not yet
