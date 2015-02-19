@@ -6,7 +6,7 @@ Welcome to the pytraj wiki!
     * `git clone https://github.com/pytraj/pytraj`
     * `cd pytraj`
     * `python ./setup.py install`
-* if using specific verion (go to `archive` folder to check the most updated and stable version)
+* if using specific verion (go to [releases](https://github.com/pytraj/pytraj/releases/) to check the most updated and stable version)
     * `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
     * `tar -xf 0.1.beta.8.tar.gz`
     * `cd pytraj-0.1.beta.8`
