@@ -18,24 +18,25 @@ Welcome to the pytraj wiki!
 
 ## 2. Using pip
 * install libcpptraj
-    * git clone https://github.com/mojyt/cpptraj
-    * cd cpptraj
-    * export CPPTRAJHOME=`pwd`
-    * ./configure -shared -nomathlib gnu
-    * (if you're using Amber, you can do `./configure -shared -nomathlib -amberlib gnu`)
-    * make libcpptraj
+    * `git clone https://github.com/mojyt/cpptraj`
+    * `cd cpptraj`
+    * export CPPTRAJHOME=\`pwd\`
+    * `./configure -shared -nomathlib gnu`
+        * (if you're using Amber, you can do `./configure -shared -nomathlib -amberlib gnu`)
+    * `make libcpptraj`
 * then install pytraj
-    * pip install pytraj
+    * (make sure to `export CPPTRAJHOME=your_cpptraj_dir` because `pytraj` will find header files in `$CPPTRAJHOME/src` and libcpptraj in `$CPPTRAJHOME/lib`
+    * `pip install pytraj`
 
 ## 3. Using conda
 Not yet
 
 ## 4. run small test after installing
-python -c 'import pytraj as pt; pt.run_tests()'
+`python -c 'import pytraj as pt; pt.run_tests()'`
 
 if you install via github, you will get full test runs
 * `cd tests`
-* python ./RunAllAndFindFailure.py
+* `python ./RunAllAndFindFailure.py`
 
 Possible errors:
 > 1. "ImportError: libcpptraj.so: cannot open shared object file: No such file or directory"
