@@ -3,13 +3,14 @@ Welcome to the pytraj wiki!
 # Install
 ## 1. github version (pytraj will take care of installing `libcpptraj`)
 * if using the most updated pytraj version (recommended)
-    * git clone https://github.com/pytraj/pytraj
-    * cd pytraj
+    * `git clone https://github.com/pytraj/pytraj`
+    * `cd pytraj`
+    * `python ./setup.py install`
 * if using specific verion (go to `archive` folder to check the most updated and stable version)
     * `wget https://github.com/pytraj/pytraj/archive/0.1.beta.8.tar.gz`
     * `tar -xf 0.1.beta.8.tar.gz`
     * `cd pytraj-0.1.beta.8`
-* `python setup.py install`
+    * `python setup.py install`
 * Done
 * Simple test: python -c 'import pytraj as pt; pt.run_tests()'
 
