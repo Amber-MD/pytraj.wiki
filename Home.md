@@ -1,7 +1,10 @@
 Welcome to the pytraj wiki!
 
 # Install
-## 1. github version
+## Using conda
+* `conda install -c pytraj pytraj-dev`
+
+## github version
 * if using the most updated pytraj version (recommended)
     * `git clone https://github.com/pytraj/pytraj`
     * `cd pytraj`
@@ -15,13 +18,10 @@ Welcome to the pytraj wiki!
 
 > Note: Possible failure: can not find netcdf.h file. Make sure to install netcdeflib or specify its include path
 
-## 2. Using pip
+## Using pip
 * not yet supported. Use "git" or "conda"
 
-## 3. Using conda
-* `conda install -c pytraj pytraj-dev`
-
-## 4. run small test after installing
+## run small test after installing
 `python -c 'import pytraj as pt; pt.run_tests()'`
 
 if you install via github, you will get full test runs
