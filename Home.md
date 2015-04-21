@@ -1,7 +1,7 @@
 Welcome to the pytraj wiki!
 
 # Install
-## 1. github version (pytraj will take care of installing `libcpptraj`)
+## 1. github version
 * if using the most updated pytraj version (recommended)
     * `git clone https://github.com/pytraj/pytraj`
     * `cd pytraj`
