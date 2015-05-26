@@ -10,7 +10,7 @@ Welcome to the pytraj wiki!
     * `cd pytraj`
     * `python ./setup.py install`
 * if using specific verion (go to [releases](https://github.com/pytraj/pytraj/releases/) to check the most updated and stable version)
-    * `wget https://github.com/pytraj/pytraj/archive/v0.1.2.dev2.tar.gz`
+    * `wget https://github.com/pytraj/pytraj/archive/v0.1.2.dev4.tar.gz`
     * (unzip and `cd` to pytraj)
     * `python setup.py install`
 * Done
