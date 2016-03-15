@@ -1,5 +1,9 @@
 Welcome to the pytraj wiki!
 
+# What's new in pytraj 1.0.0 (AMBER16)
+* Support multiple parallelization schemes (multiprocessing, MPI)
+* Integrate with biomolecular viewer in Jupyter notebook
+
 # Install
 ## Using conda
 * `conda install -c pytraj pytraj-dev`
