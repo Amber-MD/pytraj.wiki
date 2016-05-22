@@ -15,13 +15,8 @@ cd $AMBERHOME
 git pull
 make clean
 
-# force clang to link to libstdc++ 
 export CC="clang -stdlib=libstdc++"
 export CXX="clang++ -stdlib=libstdc++"
-
-# force cpptraj to link to libstdc++ in /usr/lib/libstdc++.6.dylib
-# if not, it will be linked to libstdc++ distributed by gfortran package # (/usr/local/gfortran/lib/libstdc++.6.dylib)
-
 export AMBERLDFLAGS='-L/usr/lib/'
 
 ./configure -macAccelerate clang
