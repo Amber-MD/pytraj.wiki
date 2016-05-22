@@ -4,9 +4,9 @@ For my note
 
 Download and install gfortran.
 
-    Link: [https://gcc.gnu.org/wiki/GFortranBinaries#MacOS](https://gcc.gnu.org/wiki/GFortranBinaries#MacOS)
+[https://gcc.gnu.org/wiki/GFortranBinaries#MacOS](https://gcc.gnu.org/wiki/GFortranBinaries#MacOS)
 
-    I chose the first link (OS X El Capitan (10.11): download gfortran 6.1)
+I chose the first link (OS X El Capitan (10.11): download gfortran 6.1)
 
 # Install pytraj with $AMBERHOME/miniconda
 
