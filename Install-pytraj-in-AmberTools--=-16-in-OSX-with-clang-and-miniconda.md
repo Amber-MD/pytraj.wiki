@@ -27,7 +27,7 @@ export AMBERLDFLAGS='-L/usr/lib/'
 # -      -L$(LIBDIR) $(NETCDFLIB) $(ZLIB) $(BZLIB) $(FLIBS_PTRAJ) $(READLINE)
 # +      $(AMBERLDFLAGS) -L$(LIBDIR) $(NETCDFLIB) $(ZLIB) $(BZLIB) $(FLIBS_PTRAJ) $(READLINE)
 
-./configure -macAccelerate clang
+./configure -macAccelerate -noemil clang
 make install
 
 # if you only want to test pytraj
