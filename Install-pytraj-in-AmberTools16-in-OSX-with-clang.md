@@ -28,7 +28,10 @@ export AMBERLDFLAGS='-L/usr/lib/'
 # +      $(AMBERLDFLAGS) -L$(LIBDIR) $(NETCDFLIB) $(ZLIB) $(BZLIB) $(FLIBS_PTRAJ) $(READLINE)
 
 ./configure -macAccelerate clang
-cd AmberTools/src
-make pytraj -j8
-( cd ../test && make test.pytraj )
+make install
+
+# if you only want to test pytraj
+# cd AmberTools/src
+# make pytraj -j8
+# ( cd ../test && make test.pytraj )
 ```
