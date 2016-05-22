@@ -19,7 +19,13 @@ export CC="clang -stdlib=libstdc++"
 export CXX="clang++ -stdlib=libstdc++"
 export AMBERLDFLAGS='-L/usr/lib/'
 
-# edit AmberTools/src/cpptraj/src/Makefile_at to add $(AMBERLDFLAGS) to libcpptraj build
+# edit AmberTools/src/cpptraj/src/Makefile_at to 
+# add $(AMBERLDFLAGS) to libcpptraj build
+
+#  $(LIBDIR)/libcpptraj$(SHARED_SUFFIX): $(OBJECTS) pub_fft.o $(EXTERNAL_LIBS)
+#        $(CXX) $(MAKE_SHARED) $(WARNFLAGS) $(LDFLAGS) -o $@ $(OBJECTS) pub_fft.o \
+# -               -L$(LIBDIR) $(NETCDFLIB) $(ZLIB) $(BZLIB) $(FLIBS_PTRAJ) $(READLINE)
+# +               $(AMBERLDFLAGS) -L$(LIBDIR) $(NETCDFLIB) $(ZLIB) $(BZLIB) $(FLIBS_PTRAJ) $(READLINE)
 
 ./configure -macAccelerate clang
 cd AmberTools/src
