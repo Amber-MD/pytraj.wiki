@@ -21,6 +21,7 @@ cd cpptraj
 ./configure -macAccelerate -shared -noarpack clang # add more flags if you want
 make libcpptraj
 
+cd ..
 # go back to pytraj folder
 python setup.py install
 ```
