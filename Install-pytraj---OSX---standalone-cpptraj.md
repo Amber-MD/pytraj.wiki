@@ -1,3 +1,4 @@
+```bash
 export CC="clang --stdlib=libstdc++"
 export CXX="clang++ --stdlib=libstdc++"
 
@@ -7,3 +8,4 @@ make libcpptraj
 
 # go back to pytraj folder
 python setup.py install
+```
