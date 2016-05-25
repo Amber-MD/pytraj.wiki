@@ -1,4 +1,19 @@
+Easiest: pytraj takes care
+---------------------------
 ```bash
+git clone https://github.com/amber-md/pytraj
+cd pytraj
+python setup.py install
+```
+
+A bit harder: you do it yourself
+--------------------------------
+```bash
+git clone https://github.com/amber-md/pytraj
+cd pytraj
+
+git clone https://github.com/amber-md/cpptraj
+
 export CC="clang --stdlib=libstdc++"
 export CXX="clang++ --stdlib=libstdc++"
 
