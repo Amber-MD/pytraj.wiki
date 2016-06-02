@@ -1,3 +1,5 @@
+How?
+====
 - remove old versions
 
 ```bash
@@ -16,3 +18,8 @@ amber.conda install -c ambermd pytraj==1.0.6
 ```bash
 amber.python -c 'import pytraj; print(pytraj.__version__)'
 ```
+
+Notes
+=====
+
+If getting `amber.python: command not found`, try with normal `python` command. Please check Amber16 manual.
