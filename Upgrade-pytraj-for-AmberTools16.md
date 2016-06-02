@@ -25,7 +25,11 @@ amber.python -m pip install pytraj==1.0.6 --prefix=$AMBERHOME
 - check
 
 ```bash
+# get version
 amber.python -c 'import pytraj; print(pytraj.__version__)'
+
+# get pytraj directory
+amber.python -c 'import pytraj; print(pytraj)'
 ```
 
 Notes
