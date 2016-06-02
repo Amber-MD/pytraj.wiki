@@ -10,8 +10,16 @@ rm -rf $AMBERHOME/lib/libcpptraj.so # or libcpptraj.dylib if using osx
 
 - install pytraj
 
+Either using `conda` (prefer) or using `pip`
+
+`conda`
 ```bash
 amber.conda install -c ambermd pytraj==1.0.6
+```
+
+`pip`
+```bash
+amber.python -m pip install pytraj==1.0.6 --prefix=$AMBERHOME
 ```
 
 - check
