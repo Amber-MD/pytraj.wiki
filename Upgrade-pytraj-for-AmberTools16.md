@@ -3,7 +3,8 @@ How?
 - remove old versions
 
 ```bash
-rm -rf $AMBERHOME/lib/python2.7/site-packages/pytraj # or whatever python version you are using
+rm -rf $AMBERHOME/lib/python2.7/site-packages/pytraj
+# you might need to change to your python version
 rm -rf $AMBERHOME/lib/libcpptraj.so # or libcpptraj.dylib if using osx
 ```
 
