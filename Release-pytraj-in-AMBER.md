@@ -19,7 +19,9 @@ Release AmberTools
 ```bash
 cd $AMBERHOME
 bash mkrelease_at 
-# pytraj files will be cythonized during this process. ISRELEASE will be changed from `False` to `True`
+# pytraj files will be cythonized during this process. 
+# ISRELEASE will be changed from `False` to `True`
 # users do not need Cython to install pytraj
-# cythonized (cpp) file will be included in AmberTools*tar file but they are not kept track in git repo
+# cythonized (cpp) file will be included in AmberTools*tar file 
+# but they are not kept track in git repo
 ```
