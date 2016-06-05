@@ -25,3 +25,5 @@ bash mkrelease_at
 # cythonized (cpp) file will be included in AmberTools*tar file 
 # but they are not kept track in git repo
 ```
+
+**updated**: make sure to add cythonized cpp files to git repo of amber{number}-with-patches branch
