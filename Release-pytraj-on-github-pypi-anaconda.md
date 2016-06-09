@@ -18,5 +18,5 @@ adjust to your need.
 twine upload ...
 
 # anaconda
-anaconda upload ...
+anaconda upload ... --user ambermd
 ```
