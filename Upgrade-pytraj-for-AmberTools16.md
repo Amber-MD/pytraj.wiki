@@ -14,7 +14,7 @@ Either using `conda` (prefer) or using `pip`
 
 `conda`
 ```bash
-amber.conda install -c ambermd pytraj==1.0.6
+amber.conda install -c ambermd pytraj==1.0.7
 ```
 
 `pip`
