@@ -19,7 +19,7 @@ amber.conda install -c ambermd pytraj==1.0.6
 
 `pip`
 ```bash
-amber.python -m pip install pytraj==1.0.6 --prefix=$AMBERHOME
+amber.pip install pytraj --prefix=$AMBERHOME --upgrade
 ```
 
 - check
