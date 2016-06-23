@@ -1,0 +1,1 @@
+should compile both `pytraj` and `libcpptraj` with debug mode.
