@@ -2,7 +2,9 @@ Welcome to the pytraj wiki!
 
 # v.1.0.7.dev
 
-- add: ?
+- add StrippedTrajectoryIterator
+- add `load_url`
+- add pickling `TrajectoryIterator` with tranformation
 
 # v1.0.6
 
