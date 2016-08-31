@@ -1,7 +1,7 @@
 Welcome to the pytraj wiki!
 
-# v.1.0.8.dev
-- 
+# v1.0.9 and v1.0.8
+- https://github.com/Amber-MD/pytraj/releases/tag/v1.0.9
 
 # v.1.0.7
 
