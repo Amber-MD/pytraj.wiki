@@ -3,8 +3,6 @@ Welcome to the pytraj wiki!
 # Change Log
 
 ## v1.0.9 and v1.0.8
-What's new (vs v1.0.7)
-------------------------
 
 - ADD: support `xtc` format
 - ADD: support `hieragglo` and `dbscan` clustering
