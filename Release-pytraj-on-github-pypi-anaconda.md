@@ -1,4 +1,4 @@
-OUTDATED
+**OUTDATED**
 
 - create git release tag (e.g `v1.0.7`)
 
