@@ -4,11 +4,9 @@
 
 - build binary
 ```
-git clone https://github.com/hainm/build_pytraj
-cd build_pytraj
-source build_pip.sh
-# upload gz file to hainm
-source build_conda.sh
+git fetch origin # to update tag
+git checkout tag_number # e.g: git checkout v2.0.0
+sh devtools/build_all_wheels.sh # will build pip and conda-install versions
 ```
 
 adjust to your need.
