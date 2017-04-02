@@ -1,0 +1,4 @@
+- macsos build with AmberTools17
+    - python: 3.5
+    - Error: [fill me]
+    - Solution: Pre-cythonize files first. Ack.
