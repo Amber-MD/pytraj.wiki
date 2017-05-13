@@ -15,5 +15,8 @@ pytest -vs test_io/test_write_pdb.py::test_trajectory_writer
 
 # run test with pattern. e.g: run all tests having "frame" in their function names
 pytest -vs -k frame
+
+# run test with code coverage report
+pytest -vs --cov=pytraj --cov-report=html
 ```
 
