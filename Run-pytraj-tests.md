@@ -1,7 +1,5 @@
 pytraj uses [pytest](https://docs.pytest.org/en/latest/) for testing.
 
-Please check here: https://github.com/Amber-MD/pytraj/issues/1369
-
 Quick guide
 
 ```
